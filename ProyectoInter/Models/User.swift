@@ -6,3 +6,9 @@
 //
 
 import Foundation
+
+struct User: Codable {
+		let Usuario: String
+		let Identificacion: String
+		let Nombre: String
+}

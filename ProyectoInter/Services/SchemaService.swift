@@ -6,3 +6,18 @@
 //
 
 import Foundation
+
+final class SchemaService {
+		private let httpClient: HTTPClientProtocol
+		private let endpoint = "https://apitesting.interrapidisimo.co/apicontrollerpruebas/api/SincronizadorDatos/ObtenerEsquema/true"
+
+		init(httpClient: HTTPClientProtocol = HTTPClient()) {
+				self.httpClient = httpClient
+		}
+
+		func fetchSchema() async throws -> [TableDefinition] {
+				let request = try RequestBuilder.buildRequest(baseURL: endpoint)
+				let schema = try await httpClient.performRequest(request, decodeTo: [TableDefinition].self)
+				return schema
+		}
+}

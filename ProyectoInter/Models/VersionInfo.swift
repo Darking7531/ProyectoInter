@@ -6,3 +6,7 @@
 //
 
 import Foundation
+
+struct VersionInfo: Decodable {
+		let version: String
+}

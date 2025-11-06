@@ -6,3 +6,9 @@
 //
 
 import Foundation
+
+struct TableDefinition: Codable, Identifiable {
+		let id = UUID()
+		let tableName: String
+		let columns: [String]
+}

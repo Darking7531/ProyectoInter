@@ -6,3 +6,9 @@
 //
 
 import Foundation
+
+struct Localidad: Codable, Identifiable {
+		let id = UUID()
+		let AbreviacionCiudad: String
+		let NombreCompleto: String
+}
