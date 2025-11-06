@@ -6,6 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		5063E9F72EBC2C660047169A /* LocalidadEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5063E9F12EBC2C660047169A /* LocalidadEntity+CoreDataClass.swift */; };
+		5063E9F82EBC2C660047169A /* TableEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5063E9F32EBC2C660047169A /* TableEntity+CoreDataClass.swift */; };
+		5063E9F92EBC2C660047169A /* LocalidadEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5063E9F22EBC2C660047169A /* LocalidadEntity+CoreDataProperties.swift */; };
+		5063E9FA2EBC2C660047169A /* TableEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5063E9F42EBC2C660047169A /* TableEntity+CoreDataProperties.swift */; };
+		5063E9FB2EBC2C660047169A /* UserEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5063E9F52EBC2C660047169A /* UserEntity+CoreDataClass.swift */; };
+		5063E9FC2EBC2C660047169A /* UserEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5063E9F62EBC2C660047169A /* UserEntity+CoreDataProperties.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		5063E9932EBC18210047169A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +36,12 @@
 		5063E97D2EBC18200047169A /* ProyectoInter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProyectoInter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5063E9922EBC18210047169A /* ProyectoInterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProyectoInterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5063E99C2EBC18210047169A /* ProyectoInterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ProyectoInterUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5063E9F12EBC2C660047169A /* LocalidadEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LocalidadEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		5063E9F22EBC2C660047169A /* LocalidadEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LocalidadEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		5063E9F32EBC2C660047169A /* TableEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TableEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		5063E9F42EBC2C660047169A /* TableEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TableEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		5063E9F52EBC2C660047169A /* UserEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UserEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		5063E9F62EBC2C660047169A /* UserEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UserEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -75,6 +90,12 @@
 		5063E9742EBC18200047169A = {
 			isa = PBXGroup;
 			children = (
+				5063E9F12EBC2C660047169A /* LocalidadEntity+CoreDataClass.swift */,
+				5063E9F22EBC2C660047169A /* LocalidadEntity+CoreDataProperties.swift */,
+				5063E9F32EBC2C660047169A /* TableEntity+CoreDataClass.swift */,
+				5063E9F42EBC2C660047169A /* TableEntity+CoreDataProperties.swift */,
+				5063E9F52EBC2C660047169A /* UserEntity+CoreDataClass.swift */,
+				5063E9F62EBC2C660047169A /* UserEntity+CoreDataProperties.swift */,
 				5063E97F2EBC18200047169A /* ProyectoInter */,
 				5063E9952EBC18210047169A /* ProyectoInterTests */,
 				5063E99F2EBC18210047169A /* ProyectoInterUITests */,
@@ -236,6 +257,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5063E9F72EBC2C660047169A /* LocalidadEntity+CoreDataClass.swift in Sources */,
+				5063E9F82EBC2C660047169A /* TableEntity+CoreDataClass.swift in Sources */,
+				5063E9F92EBC2C660047169A /* LocalidadEntity+CoreDataProperties.swift in Sources */,
+				5063E9FA2EBC2C660047169A /* TableEntity+CoreDataProperties.swift in Sources */,
+				5063E9FB2EBC2C660047169A /* UserEntity+CoreDataClass.swift in Sources */,
+				5063E9FC2EBC2C660047169A /* UserEntity+CoreDataProperties.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

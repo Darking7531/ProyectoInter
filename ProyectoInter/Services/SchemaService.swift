@@ -18,6 +18,10 @@ final class SchemaService {
 		func fetchSchema() async throws -> [TableDefinition] {
 				let request = try RequestBuilder.buildRequest(baseURL: endpoint)
 				let schema = try await httpClient.performRequest(request, decodeTo: [TableDefinition].self)
+
+				DataManager.shared.saveTables(schema)
+
 				return schema
 		}
 }
+

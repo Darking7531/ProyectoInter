@@ -45,8 +45,17 @@ final class AuthService {
 				)
 
 				let userResponse = try await httpClient.performRequest(request, decodeTo: User.self)
-				return userResponse
+					DataManager.shared.clearUser()
+					DataManager.shared.saveUser(userResponse)
+
+					return userResponse
 		}
+	
+	private func persistUser(_ user: User) {
+			DataManager.shared.clearUser()
+			DataManager.shared.saveUser(user)
+	}
+	
 }
 
 struct AuthBody: Codable {

@@ -15,9 +15,19 @@ final class LocalidadesService {
 				self.httpClient = httpClient
 		}
 
-		func fetchLocalidades() async throws -> [Localidad] {
-				let request = try RequestBuilder.buildRequest(baseURL: endpoint)
-				let localidades = try await httpClient.performRequest(request, decodeTo: [Localidad].self)
-				return localidades
-		}
+			
+			func fetchLocalidades() async throws -> [Localidad] {
+					do {
+							let request = try RequestBuilder.buildRequest(baseURL: endpoint)
+							let localidades = try await httpClient.performRequest(request, decodeTo: [Localidad].self)
+							DataManager.shared.saveLocalidades(localidades)
+							return localidades
+					} catch {
+							print("⚠️ Error de red, usando datos locales: \(error.localizedDescription)")
+							let cached = DataManager.shared.fetchLocalidades()
+							return cached.map { Localidad(AbreviacionCiudad: $0.abreviacionCiudad ?? "", NombreCompleto: $0.nombreCompleto ?? "") }
+					}
+			}
+
 }
+
